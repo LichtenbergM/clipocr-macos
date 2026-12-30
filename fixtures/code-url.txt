@@ -1,0 +1,3 @@
+https://example.com/api/v1?lang=de&limit=42
+const result = await fetch(url);
+user_id: 10842; total: 19.95 EUR
